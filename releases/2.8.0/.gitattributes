@@ -1,0 +1,5 @@
+# Preserve the exact bytes recorded by MANIFEST.json on all platforms.
+skill/** -text
+INSTALL.md -text
+LICENSE -text
+MANIFEST.json -text

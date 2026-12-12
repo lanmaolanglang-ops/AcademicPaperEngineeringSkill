@@ -1,0 +1,262 @@
+{
+  "INSTALL.md": {
+    "bytes": 1610,
+    "sha256": "e3bf38380512af6c2438ece7e2b2291c921deaf7217283f15fb41e67b83cba41"
+  },
+  "LICENSE": {
+    "bytes": 1075,
+    "sha256": "301a38cddf68becd7b525f4df4b7fb898fd27737308895eebffbcf4ebd72d238"
+  },
+  "skill/academic-paper-engineering-v2-5/SKILL.md": {
+    "bytes": 19928,
+    "sha256": "7462d895895952b35394edae56a8a9aaad67e0e11e8e6e05242fd066a7b1bf86"
+  },
+  "skill/academic-paper-engineering-v2-5/agents/academic_reviewer.md": {
+    "bytes": 1968,
+    "sha256": "ccf0aa3f370f707d7a7f41b3dc3510d18774263ea0daae16a1b2a2bbade81ecc"
+  },
+  "skill/academic-paper-engineering-v2-5/agents/citation_checker.md": {
+    "bytes": 3879,
+    "sha256": "168b21e5e20ba0576ee68769156c4818d7726b2819f3501af12648101b1e3aa1"
+  },
+  "skill/academic-paper-engineering-v2-5/agents/data_auditor.md": {
+    "bytes": 2024,
+    "sha256": "3c8eb9c017f17dc89cc8f06837a741381022b21bfd73d1dce56ddcbd1d4d6445"
+  },
+  "skill/academic-paper-engineering-v2-5/agents/document_formatter.md": {
+    "bytes": 2644,
+    "sha256": "0d47e98816420b28b2d57be734374df7b2d82020fddf2e45e499432d0c13b5fa"
+  },
+  "skill/academic-paper-engineering-v2-5/agents/final_acceptance.md": {
+    "bytes": 11121,
+    "sha256": "382dde4bc71c8c790bdda72729f2a5394f7fd83219bbfa50238bd0d17637e648"
+  },
+  "skill/academic-paper-engineering-v2-5/agents/openai.yaml": {
+    "bytes": 296,
+    "sha256": "85638a664b94e9882b657748b13ddd24c9aa0ba09016eac1df804b7bd2adac35"
+  },
+  "skill/academic-paper-engineering-v2-5/agents/structure_optimizer.md": {
+    "bytes": 1821,
+    "sha256": "440f05cd2383a942315af3768c4b9a465055cd6d60d832f68448cead40777f9f"
+  },
+  "skill/academic-paper-engineering-v2-5/knowledge/case_analysis_template.md": {
+    "bytes": 2311,
+    "sha256": "336486511039b9d8c4b4c4fd259c2c4100e056eaae11f2d474f3ec5b0b816531"
+  },
+  "skill/academic-paper-engineering-v2-5/knowledge/case_library/case_001_energy_transition_paper/README.md": {
+    "bytes": 1056,
+    "sha256": "08013b181825b102f45551f65affe95f51a4d42e63246d1fa25b98e8118cff74"
+  },
+  "skill/academic-paper-engineering-v2-5/knowledge/case_library/case_001_energy_transition_paper/decision_records.md": {
+    "bytes": 799,
+    "sha256": "a7e2749b9354180870643f8b60aa8e919c5d064eadee2e67b56039903b7a0f8b"
+  },
+  "skill/academic-paper-engineering-v2-5/knowledge/case_library/case_001_energy_transition_paper/evidence_examples.md": {
+    "bytes": 808,
+    "sha256": "966f31e4f85076289221af00911b7cf49422da9e1b1fb3f212411bdfcda2a833"
+  },
+  "skill/academic-paper-engineering-v2-5/knowledge/case_library/case_001_energy_transition_paper/failure_modes.md": {
+    "bytes": 1067,
+    "sha256": "25095dc535e324a16d6dbaffbcab9741f122ba2630d24e257eb0a0c33ed82c31"
+  },
+  "skill/academic-paper-engineering-v2-5/knowledge/case_library/case_001_energy_transition_paper/lessons_learned.md": {
+    "bytes": 822,
+    "sha256": "f634171aa913fe85967cff9eea1458461cf8b18085ab03a4686a3790ace2c780"
+  },
+  "skill/academic-paper-engineering-v2-5/knowledge/case_library/case_001_energy_transition_paper/problem_definition.md": {
+    "bytes": 663,
+    "sha256": "2d4997c8e589b225dc11068ee0e24ff23b65c60ac732a12fa66a3e70696d7ee1"
+  },
+  "skill/academic-paper-engineering-v2-5/knowledge/case_library/case_001_energy_transition_paper/revision_history.md": {
+    "bytes": 673,
+    "sha256": "6c427e9c1e0e116155c31e5b4e5e4ad272cad682a01ee01617bbdd7629b031a8"
+  },
+  "skill/academic-paper-engineering-v2-5/knowledge/case_library/case_001_energy_transition_paper/workflow.md": {
+    "bytes": 646,
+    "sha256": "a9b19b822a6bb9f94fd3e5dfb69ccf4a6a6d22f264b32c499eb86215c71f3984"
+  },
+  "skill/academic-paper-engineering-v2-5/knowledge/common_failure_modes.md": {
+    "bytes": 3160,
+    "sha256": "0bf598ccec11735600bca2e3e33c96bb29781b9b3c5628bf3a49af425ed6de9a"
+  },
+  "skill/academic-paper-engineering-v2-5/knowledge/high_quality_paper_rules.md": {
+    "bytes": 2309,
+    "sha256": "66838b446be7b8c30754c41e25886e3c541102a10491987f340aaf6295bf3f18"
+  },
+  "skill/academic-paper-engineering-v2-5/modules/01_requirement_analysis.md": {
+    "bytes": 2673,
+    "sha256": "2e7e5549638d515b82ae99e35c0b7d2b849e27546268168cdf2ec209eccca3fb"
+  },
+  "skill/academic-paper-engineering-v2-5/modules/02_structure_design.md": {
+    "bytes": 2417,
+    "sha256": "15492f34b9e6382edd147ca55e1e694feab3b81fd36fcc84d405657bb1cead90"
+  },
+  "skill/academic-paper-engineering-v2-5/modules/03_content_generation.md": {
+    "bytes": 2654,
+    "sha256": "1899c14bb4436c17b8b7067de4ddd5769fdd7129f447ff4a6532630e65ad0d5d"
+  },
+  "skill/academic-paper-engineering-v2-5/modules/04_data_audit.md": {
+    "bytes": 2764,
+    "sha256": "c7d98908afecf48e696d47b157bc489e6282bbf389aee110b9a32f06aa752e3c"
+  },
+  "skill/academic-paper-engineering-v2-5/modules/05_technical_review.md": {
+    "bytes": 2231,
+    "sha256": "f8f9553e5004f2b1e9d8fcce2d0d0f752bca95f04ad810a4b0e9a908952417e0"
+  },
+  "skill/academic-paper-engineering-v2-5/modules/06_citation_review.md": {
+    "bytes": 3220,
+    "sha256": "dcef6308acda64cf5c2b685ca363a1b98d911b0ba4dac8fc7009c22b44b3e277"
+  },
+  "skill/academic-paper-engineering-v2-5/modules/07_ai_quality_control.md": {
+    "bytes": 8591,
+    "sha256": "3e7b4d32ffdd1427e4fae501608b3b789bdcfbbabe881bc94524591d5fcf8170"
+  },
+  "skill/academic-paper-engineering-v2-5/modules/08_format_delivery.md": {
+    "bytes": 4472,
+    "sha256": "a042171a7357a803cf80c022274567ad13124272cc009d484470bf729de2038f"
+  },
+  "skill/academic-paper-engineering-v2-5/modules/09_revision_management.md": {
+    "bytes": 4263,
+    "sha256": "137fa9f60c5aea13d1951c36c84e6a123217a8f9922863367907525e9e1d6f16"
+  },
+  "skill/academic-paper-engineering-v2-5/references/checking_contract.md": {
+    "bytes": 14565,
+    "sha256": "d1a59f91c87b1855f395969cd1ca26e279c978b6768b0929408acff79c036ac4"
+  },
+  "skill/academic-paper-engineering-v2-5/references/chinese_engineering_prose.md": {
+    "bytes": 5953,
+    "sha256": "0f2b91a3ce3719d085493e2b0a86748e9ef9c7975ea5f39127cee8312a44160d"
+  },
+  "skill/academic-paper-engineering-v2-5/references/chinese_paper_format.md": {
+    "bytes": 7798,
+    "sha256": "711be1d7a37c479fcbeae5de452add78d5d5f39788bea02c5149e8c6c94231bc"
+  },
+  "skill/academic-paper-engineering-v2-5/references/compact_audit.md": {
+    "bytes": 3080,
+    "sha256": "d9ade2efca94f115242a9befce2342afd628faaecb5b10d99f04e8073298893f"
+  },
+  "skill/academic-paper-engineering-v2-5/references/evidence_examples.md": {
+    "bytes": 3512,
+    "sha256": "c95238dab194ea560e3b27ee36e18e7a3cfc077a61da001978a45cea26135ac4"
+  },
+  "skill/academic-paper-engineering-v2-5/references/evidence_locator.md": {
+    "bytes": 2533,
+    "sha256": "e88765197a37399fb189fa4c2e7cbd421b83315012a27ab34b0e28d5c3b70aa0"
+  },
+  "skill/academic-paper-engineering-v2-5/references/literature_verification.md": {
+    "bytes": 20703,
+    "sha256": "28754cbf3631d4b4c459ed216fe8f986c42ab7db1221d80fda548174d5640865"
+  },
+  "skill/academic-paper-engineering-v2-5/references/method_review.md": {
+    "bytes": 3161,
+    "sha256": "e10a44527e164fb06f77f001c7f53a748ace0687114657673eff6385cb8c7925"
+  },
+  "skill/academic-paper-engineering-v2-5/references/paperrr_review.md": {
+    "bytes": 3849,
+    "sha256": "e134cca232657c7786ae5b76c9e130ed2398d82a2baa2577b731a046ff5cfe89"
+  },
+  "skill/academic-paper-engineering-v2-5/references/release_checks.md": {
+    "bytes": 3681,
+    "sha256": "e082feaf9409c506edcbc4e973ad8f8824367959533b5fb7a95e4983bc74833d"
+  },
+  "skill/academic-paper-engineering-v2-5/references/reproducible_search.md": {
+    "bytes": 3031,
+    "sha256": "e1c5bccc7567ed2d1062ad107eb4209eb39f602082be82847c60e8a57656ddda"
+  },
+  "skill/academic-paper-engineering-v2-5/references/writing_quality_fields.md": {
+    "bytes": 1912,
+    "sha256": "12e179b51599edc907d4b38f0e3686ecf5011aebc64ecd2f626971c5fcd95bda"
+  },
+  "skill/academic-paper-engineering-v2-5/references/writing_quality_pilot.md": {
+    "bytes": 3868,
+    "sha256": "f41f21a357877e9fcaaabff6eada80b09d8f7dd1e41a94cf12a497c4273c22e2"
+  },
+  "skill/academic-paper-engineering-v2-5/scripts/apply_cn_paper_style.py": {
+    "bytes": 12088,
+    "sha256": "f20bbb3acfd415bfed37ea9fe24dcba2c38bf1cc208b975d7a9ad4eb519ee1cf"
+  },
+  "skill/academic-paper-engineering-v2-5/scripts/check_literature_record.py": {
+    "bytes": 44065,
+    "sha256": "c5b835a7b0c994fec451a392e7472a9982ed68f8c3fa967ecb21ce6015e88446"
+  },
+  "skill/academic-paper-engineering-v2-5/scripts/check_method_review.py": {
+    "bytes": 10965,
+    "sha256": "0965415c4d8931254bd7a01e33259c29c93185eba1a69af010f730b42e301d0c"
+  },
+  "skill/academic-paper-engineering-v2-5/scripts/check_search_run.py": {
+    "bytes": 13162,
+    "sha256": "f214bec2ea31257e8897c902534c1eb04ce0a858cc0ba6ea81db4c7694abf812"
+  },
+  "skill/academic-paper-engineering-v2-5/scripts/collect_search.py": {
+    "bytes": 6113,
+    "sha256": "e961080440898462859f05c1291dc2e059357ddc6d9b5843bf88317214c095ea"
+  },
+  "skill/academic-paper-engineering-v2-5/scripts/locate_evidence.py": {
+    "bytes": 12003,
+    "sha256": "e0f778487530c4fb3662de6a67e796e99837aff6fa81b47a07b243054ada7c74"
+  },
+  "skill/academic-paper-engineering-v2-5/scripts/render_audit_report.py": {
+    "bytes": 8359,
+    "sha256": "9f9ef549f8581c95773290af927bd1145341cd33032f22094f27afb4b2cc6b91"
+  },
+  "skill/academic-paper-engineering-v2-5/scripts/review_paperrr.py": {
+    "bytes": 15206,
+    "sha256": "97315bfd79e636dd93f30d36e0db991871a1d4bfae07345b08e79b949eeb22ce"
+  },
+  "skill/academic-paper-engineering-v2-5/scripts/workflow_io.py": {
+    "bytes": 5158,
+    "sha256": "c676a3bb70655bb1854aa2ad68ddc91656724203cde1aab40b8c80f68426bb8f"
+  },
+  "skill/academic-paper-engineering-v2-5/scripts/writing_quality/__init__.py": {
+    "bytes": 59,
+    "sha256": "8e4cdd28a0ab76e019194ddee689a2203bff0635da10761b3feb0d0195811047"
+  },
+  "skill/academic-paper-engineering-v2-5/scripts/writing_quality/__main__.py": {
+    "bytes": 7090,
+    "sha256": "4baf7808c84bde094c6a5a87989b45c3904ab6d1174899c49077a7e231eaa688"
+  },
+  "skill/academic-paper-engineering-v2-5/scripts/writing_quality/analysis.py": {
+    "bytes": 16758,
+    "sha256": "9b2c3aaa97f43142c5ef2eb5c6cdd42137366a32ee3914a348c4e1a212f459dc"
+  },
+  "skill/academic-paper-engineering-v2-5/scripts/writing_quality/document.py": {
+    "bytes": 10821,
+    "sha256": "2b2a14f9dfb163103878130ac2687e81e31f21af8028f7d9cf5fe9638a830115"
+  },
+  "skill/academic-paper-engineering-v2-5/scripts/writing_quality/handoff.py": {
+    "bytes": 9067,
+    "sha256": "ab6181bafa2eee70035e48fff3c67a2cf88a4366e36b8dbaba3cc995475a325d"
+  },
+  "skill/academic-paper-engineering-v2-5/scripts/writing_quality_pilot.py": {
+    "bytes": 5274,
+    "sha256": "069b97ff4081928d997206f1f79232f012a92a55f9e3b9623c018956bde92cc7"
+  },
+  "skill/academic-paper-engineering-v2-5/templates/decision_record_template.md": {
+    "bytes": 1987,
+    "sha256": "831acc1b67dd903efaf7d94841fb2023f99d6bceb2fbcbbd0e46b26f35475cf1"
+  },
+  "skill/academic-paper-engineering-v2-5/templates/evidence_ledger_template.md": {
+    "bytes": 30788,
+    "sha256": "c92fc1b5141a06faf34b4bfcf33b04696064f96d49cd52023599d49f0e81ca4e"
+  },
+  "skill/academic-paper-engineering-v2-5/templates/final_acceptance_report.md": {
+    "bytes": 6382,
+    "sha256": "303ce4ae1ed691d9d25ab0109308eccd242f26de7bc1a997878b671a740b519d"
+  },
+  "skill/academic-paper-engineering-v2-5/templates/final_check_template.md": {
+    "bytes": 4572,
+    "sha256": "1539eeea55fa8ea25d70c60ab60c0a8caf6b2eb23827f85ff4c1f9b51c1eb50c"
+  },
+  "skill/academic-paper-engineering-v2-5/templates/project_run_record.md": {
+    "bytes": 9355,
+    "sha256": "ba2afa6d0b0db3c9fe283328d80c43c6917c6405ec0081a805ebf31ab31f7ce8"
+  },
+  "skill/academic-paper-engineering-v2-5/templates/review_report_template.md": {
+    "bytes": 3016,
+    "sha256": "29a86c0d74e7fceee0f638c4c65626345a5329d551b15f3a8af11c6809dabc87"
+  },
+  "skill/academic-paper-engineering-v2-5/templates/user_prompt_templates.md": {
+    "bytes": 6375,
+    "sha256": "07de2e53dd412ef23213a24e6abac3916a6bcd44913e07f5d65235986de353b6"
+  }
+}

@@ -1,77 +1,86 @@
-# Academic Paper Engineering Skill 2.7.0
+# Academic Paper Engineering Skill
 
-当前正式发行版本：**v2.7.0**。从已验收的 2.7.0-candidate-fix2 整理，保持安装与调用名称 `academic-paper-engineering-v2-5`。
+**中文工程论文写作与审查 · v2.8.0**
 
-将题目、资料和草稿推进为有依据、可复核、可交付的论文工程。支持可复现检索、来源与发表状态核验、方法核查、跨格式证据定位和三层审计报告；保留原九阶段工作流及最终验收契约。
+把论文草稿、原始记录和参考文献交给 Codex，让它查清一个数字怎么算出来、哪篇文献支持它，以及改动后摘要、图表和结论是否仍然一致。
 
-本包有权许可的项目内容采用 [MIT](releases/2.7.0/LICENSE)，原版权声明保留。项目所有者已明确选择将其依法拥有或有权许可的新增、修改内容采用 MIT；具体范围见 [LICENSE_STATUS](releases/2.7.0/LICENSE_STATUS.md)，外部依赖见 [第三方说明](releases/2.7.0/THIRD_PARTY_NOTICES.md)。这不是法律权属或绝对原创性认证。
+[下载 v2.8.0 安装包](https://github.com/lanmaolanglang-ops/AcademicPaperEngineeringSkill/releases/download/v2.8.0/AcademicPaperEngineeringSkill-2.8.0.zip)　·　[安装说明](releases/2.8.0/INSTALL.md)　·　[本版变化](releases/2.8.0/RELEASE_NOTES.md)　·　[验证记录](releases/2.8.0/VALIDATION.md)　·　[MIT](releases/2.8.0/LICENSE)
 
-下载 [v2.7.0 Release](https://github.com/lanmaolanglang-ops/AcademicPaperEngineeringSkill/releases/tag/v2.7.0) 的独立公共 ZIP；源码自动归档还包含历史版本，不等同于安装包。[发布说明](releases/2.7.0/RELEASE_NOTES.md)区分新增能力和限制，[验证记录](releases/2.7.0/docs/VALIDATION.md)区分本轮实际回归与历史结果。
+## 一个算例，看看它会查什么
 
-[三分钟开始](releases/2.7.0/docs/QUICKSTART.md) · [安装与调用](releases/2.7.0/docs/INSTALL.md) · [完整使用说明](releases/2.7.0/docs/USER_GUIDE.md) · [核心入口](releases/2.7.0/skill/academic-paper-engineering-v2-5/SKILL.md)
+假设草稿写着“改造后用电量下降了 8.3%”。你提供的记录如下。
 
-## 你可以让它做什么
+| 统计期 | 用电量 | 产量 | 单位产品电耗 |
+| --- | ---: | ---: | ---: |
+| 改造前 | 120 kWh | 10 t | 12 kWh/t |
+| 改造后 | 132 kWh | 12 t | 11 kWh/t |
 
-| 你的目标 | 工作方式 | 典型成果 |
-| --- | --- | --- |
-| 我要写论文 | 先读需求和实际材料，建立问题、边界和证据计划 | 需求表、结构提纲、分章草稿、待核项 |
-| 我要优化论文 | 先诊断结构、技术、数据和引用，再在授权范围内改副本 | 诊断报告、候选新稿、修改和复核记录 |
-| 我要检查论文 | 按当前版本只读审查，不自动修改正文 | 有位置、严重程度、依据及关闭标准的报告 |
-| 我要核查数据或引用 | 逐条比对来源、原句、对象、时期和条件 | 数据表、主张证据关系、引用核查与缺口 |
-| 我要准备提交 | 生成所需文件并检查当前版本、页面和硬要求 | DOCX/PDF、恢复版本、最终验收报告 |
+这组示例数据里，总用电量增加了 10%，下降 8.3% 的是单位产品电耗。若把“节电 8.3%”写进摘要，读者很容易以为电表读数也降了。
 
-适用于课程论文、技术综述、实验报告、调研报告、科研初稿与工程分析。实验和调研仍需真实原始记录；不能让AI补造样本或结果。结构、图数、字数与文献数服从你的实际要求。
+可以这样改写这句话。
 
-## 中文论文排版
+> 两个统计期内，产量由 10 t 增至 12 t，总用电量由 120 kWh 增至 132 kWh。折算到每吨产品，电耗由 12 kWh 降至 11 kWh，降幅约为 8.3%。
 
-学校、期刊或用户模板优先；没有模板时按[中文论文默认样式](releases/2.7.0/skill/academic-paper-engineering-v2-5/references/chinese_paper_format.md)设置正文宋体小四、标题黑体、明确行距与缩进，并检查DOCX实际字体及页面。它是可覆盖的产品默认，不是所有学校统一标准。缺字体与未检项明确记录，不以文件生成成功代替排版通过。
+若还要把降幅归因于改造，需要继续核对产品规格、负荷和统计范围。你也可以让 Skill 找出摘要、正文、图注和结论中所有使用这一数字的位置，一次核对。
 
-## 为什么不只用一句写作提示词
+## 快速开始
 
-普通写作请求往往只得到一段文字。本Skill还要求保留这段文字的依据、版本和完成状态：
-
-- **证据台账**：来源存在、实际已读和支持具体主张分别判断；支持、反驳、背景与缺源不混用。
-- **逐次位置**：同一结论在摘要、正文、表格、图注和结论中复用，每个位置都能追溯；改数不能只改第一次。
-- **审查和修订**：先指出问题，再落实授权修改，最后重新核查影响项；保留原稿及恢复依据。
-- **最终验收**：草稿写完、Word保存或PDF导出都不能自动等于“可以提交”。
-
-## 第一次怎么说
-
-安装后直接说：“我要写论文”“我要优化论文”“我要检查论文”或“我要准备最终提交”，并提供实际文件。也可明确调用：
+1. 下载上方的独立 ZIP 并解压。仓库的 **Source code** 归档还包含历史版本。
+2. 把解压后的 `skill/academic-paper-engineering-v2-5` 整个目录复制到项目的 `.agents/skills/`。已有同名版本时，先将旧目录备份到技能发现范围外，再整体替换。
+3. 在该项目新开一次 Codex 会话，附上材料，复制下面的请求。
 
 ```text
-请使用 $academic-paper-engineering-v2-5。
-我要优化这篇技术综述。请先只读诊断，再在新副本中落实有依据的修正。
-原稿和现有参考资料已附；格式不明确的地方请指出。
+请用 $academic-paper-engineering-v2-5 只读检查这篇综述和所附数据表。
+先找出摘要中最影响结论的三个数字，逐项给出原句、来源位置、
+计算过程和适用条件。列出证据不足的地方，保留原稿。
 ```
 
-第一轮应告诉你：已读材料、当前目标、当前论文版本、缺失信息、下一步。资料不足时先完成可做的规划或诊断，不假称已经有参考文献或完整正文。[四种详细调用模板](releases/2.7.0/skill/academic-paper-engineering-v2-5/templates/user_prompt_templates.md)可以直接填写。
+安装正确时，入口位于 `.agents/skills/academic-paper-engineering-v2-5/SKILL.md`。调用名保留了旧版后缀，实际版本以 [SKILL.md](releases/2.8.0/skill/academic-paper-engineering-v2-5/SKILL.md) 中的 `metadata.version` 为准。也可以直接指定这个文件让助手读取。
 
-## 完整工作流
+## 从手头的材料开始
 
-需求分析 → 结构设计 → 内容生成 → 数据审计 → 技术审查 → 引用审查 → 文本质量控制 → 格式交付 → 修改管理与当前版本验收。
+| 现在有什么 | 可以直接提出的请求 | 适合查看的说明 |
+| --- | --- | --- |
+| 题目、课程要求和几篇文献 | 列出各节要回答的问题，标明哪些已有证据、哪些还缺数据 | [需求与结构](releases/2.8.0/skill/academic-paper-engineering-v2-5/modules/02_structure_design.md) |
+| 一段读起来像文献清单的综述 | 按研究对象、对照条件和测量方法重组这段，保留相互矛盾的结果，另存副本 | [中文段落编辑](releases/2.8.0/skill/academic-paper-engineering-v2-5/references/chinese_engineering_prose.md) |
+| 文献 PDF 和引用清单 | 回到原文逐条判断引用支持、反驳还是只提供背景，附页码或表号 | [文献核查](releases/2.8.0/skill/academic-paper-engineering-v2-5/references/literature_verification.md) |
+| 实验记录或 Excel | 复算关键指标，写清单位、分母、异常值和无法复算的步骤 | [方法核查](releases/2.8.0/skill/academic-paper-engineering-v2-5/references/method_review.md) |
+| 两轮 paperRR 报告及相应 Word | 标出哪些文字变了、哪些只改了分块，列出需要回查的句子 | [报告对照](releases/2.8.0/skill/academic-paper-engineering-v2-5/references/paperrr_review.md) |
+| 定稿、模板和提交要求 | 按模板核对目录页码、公式、图表、引文和导出页面，单列未检查项 | [格式交付](releases/2.8.0/skill/academic-paper-engineering-v2-5/modules/08_format_delivery.md) |
 
-阶段按依赖迭代。只查一个数字时不必重新做整篇；小任务可把台账、位置与检查结果合并在同一报告。六份角色文件是职责划分，不会自动启动六个Agent。
+任务可以只做一项。需要完整流程时，九个模块覆盖需求、结构、写作、数据、技术、引用、表达、排版和版本管理。[调用模板](releases/2.8.0/skill/academic-paper-engineering-v2-5/templates/user_prompt_templates.md)和[证据台账](releases/2.8.0/skill/academic-paper-engineering-v2-5/templates/evidence_ledger_template.md)可以直接复用。
 
-## 怎样看状态
+## v2.8.0 新增的两种检查
 
-| 最终验收状态 | 你应该如何理解 |
+### 对照检测报告和实际送检稿
+
+为每轮准备一份中文 paperRR 检测 PDF 和当时提交的 DOCX。工具会在本地按计分块对齐原文、复算字数和均分，提示显示值冲突。旧版一个完整段落可能被新版拆入两个计分块，对应的分数属于各自整块。
+
+如果要直接运行脚本，在安装后的 Skill 目录执行下列命令。把 `task` 替换为材料所在目录，四个文件名按实际情况替换。
+
+```sh
+python -B -X utf8 scripts/review_paperrr.py --allowed-root task --report new.pdf --docx new.docx --previous-report old.pdf --previous-docx old.docx --output check.json
+```
+
+单轮核查可省略两个 `--previous-*` 参数。输出文件须为新文件，父目录需支持硬链接。当前支持含文本层及逐块原文的中文三档报告。扫描件、其他平台或分档冲突需要人工核对。脚本不上传稿件，也不生成新检测分数。检测结果不能用于认定作者身份。
+
+### 比较修订前后的文字
+
+[可选写作诊断](releases/2.8.0/skill/academic-paper-engineering-v2-5/references/writing_quality_pilot.md)接受 UTF-8 Markdown 或 TXT 稿件。明确启用后，可以检查术语、数字和修改位置，在两个版本间追踪变化。科学依据、作者判断和最终提交仍需分别确认。
+
+## 运行环境与资料边界
+
+阅读工作流和模板无需安装 Python。脚本建议使用 Python 3.11 或更高版本，按任务准备依赖。实际打开 Word、导出 PDF 和核对字体取决于当前环境。
+
+| 功能 | 所需工具 |
 | --- | --- |
-| PASS | 指定版本及明确要求均有有效检查证据；只覆盖所声明范围 |
-| PARTIAL | 没有阻断项，但存在已说明的非硬要求低风险残留；不是正式PASS |
-| BLOCKED | 必需文件、关键依据、页面或外部要求等尚未闭合，不能判断可以正式提交 |
-| NOT RUN | 该项没有执行，不能当作通过 |
+| PDF 定位与 paperRR 对照 | PyMuPDF |
+| Excel 单元格与图像选区定位 | openpyxl、Pillow，按文件类型选用 |
+| 中文 DOCX 样式处理 | lxml |
+| 独立写作诊断、离线检索记录复核 | Python 标准库 |
 
-数据Verified只说明相应数字依据；关系Verified只说明该边目标受支持。算术正确不证明参数真实，引用编号闭环不证明观点有据。回归测试PASS也不是你的论文PASS。
+[检索工具](releases/2.8.0/skill/academic-paper-engineering-v2-5/references/reproducible_search.md)显式运行时会把查询发送至 Crossref。处理保密资料时请明确限定本地核查范围，并避免将敏感内容放入联网查询。安装包不含第三方库、论文原件或检测报告。
 
-## 工具和人工核实
+[发布与校验](https://github.com/lanmaolanglang-ops/AcademicPaperEngineeringSkill/releases/tag/v2.8.0)　·　[依赖与许可说明](releases/2.8.0/THIRD_PARTY_NOTICES.md)　·　[历史版本](https://github.com/lanmaolanglang-ops/AcademicPaperEngineeringSkill/releases)　·　[反馈问题](https://github.com/lanmaolanglang-ops/AcademicPaperEngineeringSkill/issues)
 
-Skill本身是Markdown规则，安装不需要Python或数据库。实际读Word、导出PDF、联网查源等依赖当前Agent已有能力。缺工具时必须说明限制，保留NOT RUN/BLOCKED；不能伪造产物或检查。
-
-你仍需提供课程模板、原始实验/调查记录、订阅或不可访问资料，以及确实要求的身份字段；核实关键专业结论并承担最终提交决定。流程不保证成绩、录用、检测分数、所有平台兼容或论文零错误。
-
-## 包内内容
-
-`skill/academic-paper-engineering-v2-5/`包含核心入口、九模块、六角色、七模板、三知识库、脱敏案例与按需参考。`docs/`是用户指南；内部运行包、原论文、私人对话、评估者判据和安全研究材料不在公开ZIP中。
-
-[更新记录](releases/2.7.0/CHANGELOG.md) · [已知验证范围](releases/2.7.0/docs/VALIDATION.md) · [故障排查](releases/2.7.0/docs/TROUBLESHOOTING.md) · [贡献指南](releases/2.7.0/CONTRIBUTING.md) · [MIT许可及范围](releases/2.7.0/LICENSE_STATUS.md)
+提交问题时，请附上版本、复现步骤和脱敏示例，去掉个人信息、未发表稿件及私有数据。
