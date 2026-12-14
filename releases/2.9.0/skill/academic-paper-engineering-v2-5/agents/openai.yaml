@@ -1,0 +1,4 @@
+interface:
+  display_name: "Academic Paper Engineering"
+  short_description: "中文论文写作与审查，核对证据、改写案例和多轮检测报告"
+  default_prompt: "请使用 $academic-paper-engineering-v2-5，先读取我的材料和目标，再推进论文工程。"
